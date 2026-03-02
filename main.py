@@ -1,1 +1,1 @@
-print("hello python on github") 
+print("1+1=12") 
